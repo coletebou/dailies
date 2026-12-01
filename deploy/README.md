@@ -5,7 +5,7 @@ Cloudflare Access plus the server's own JWT check guard it (see the main README'
 
 ```
 /srv/dailies/                      root or deploy user, group dailies, 0750
-  app/releases/<git-sha>/          a checkout with web/dist built (npm ci && npm run build in web/)
+  app/releases/<git-sha>/          a checkout with web/dist built (npm ci && npm run build in web/, with npm 12)
   app/current -> releases/<sha>    switch releases by moving this symlink, then restart
   app/venv/                        python -m venv; pip install -r server/requirements.txt
   projects/<name>/                 owned by dailies (the only writable path)

@@ -29,7 +29,7 @@ inside your project directory, so it diffs, backs up and version-controls like t
 
 ## Quick start
 
-Requirements: Python 3.11+ (tested on 3.15), Node 22+ (tested on 26; `npm test` uses Node's built-in TypeScript support), `ffmpeg` and `ffprobe` on `PATH`.
+Requirements: Python 3.11+ (tested on 3.15), Node 22.22.2+ or 24.15+ (tested on 26; `npm test` uses Node's built-in TypeScript support) with npm 12 (`npm install -g npm@12`; Node does not bundle it yet, and an older npm stops with `EBADDEVENGINES`), `ffmpeg` and `ffprobe` on `PATH`.
 
 ```sh
 git clone https://github.com/coletebou/dailies.git && cd dailies

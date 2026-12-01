@@ -10,6 +10,14 @@
     "test": "node --import ./tests/ts-resolve.mjs --test tests/*.test.ts",
     "preview": "vite preview"
   },
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": "^12.2.3",
+      "onFail": "error"
+    }
+  },
   "dependencies": {
     "perfect-freehand": "^1.2.3",
     "react": "^19.3.0",
